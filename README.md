@@ -43,6 +43,7 @@ This repository collects awesome projects and resources to explore the **Agent I
 - [LlamaIndex](https://github.com/jerryjliu/llama_index) – Data framework for LLM applications.  
 - [Chroma](https://www.trychroma.com/) – Open-source embedding database.  
 - [Weaviate](https://weaviate.io/) – Vector database for contextual memory.  
+- [ReMynd](https://remyndai.com) – macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Orchestration & Workflow
 - [LangGraph](https://github.com/langchain-ai/langgraph) – Graph-based orchestration for agents.  
